@@ -121,7 +121,7 @@ mode_admin = st.sidebar.checkbox("Mode Administrateur (Saisie / Modification)")
 acces_accorde = False
 if mode_admin:
     password = st.sidebar.text_input("Entrez le mot de passe administrateur", type="password")
-    if password == "102030Tn":
+    if password == "/102030Tn":
         st.sidebar.success("✅ Accès Administrateur autorisé")
         acces_accorde = True
     elif password != "":
